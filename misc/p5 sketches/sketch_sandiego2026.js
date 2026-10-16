@@ -1,3 +1,8 @@
+//sandiego2026
+//Amogh Dwivedi
+//amoghdwivedi.com
+
+
 function setup() {
   // Create a canvas that fills the entire browser window
   let canvas = createCanvas(500, 500);

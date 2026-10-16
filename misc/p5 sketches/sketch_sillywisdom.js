@@ -1,4 +1,6 @@
-
+//silly wisdom
+//Amogh Dwivedi
+//amoghdwivedi.com
 
 let percent;
 let target;
@@ -19,8 +21,10 @@ function preload() {
 }
 
 function setup() {
-  // Create a canvas that fills the entire browser window
   let canvas = createCanvas(500, 500);
+  canvas.parent('sketch-holder');
+  // Create a canvas that fills the entire browser window
+  // canvas = createCanvas(500, 500);
 
   canvas.parent('sketch-holder');
 
